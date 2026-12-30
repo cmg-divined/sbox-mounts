@@ -14,6 +14,10 @@ For a mount to work in sandbox mode, the mount must be compiled and dropped into
 | Half-Life 2 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | [GitHub](https://github.com/Asphaltian/sbox-public/tree/source-mount) |
 | Skyrim | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | [GitHub](https://github.com/cmg-divined/skyrim-sbox-mount) |
 | The Sims 4 | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | [Github](https://github.com/IdentityGames/sbox-ts4m) |
+| SOMA | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | [GitHub](https://github.com/ScaredOwlk/sbox-mounts-soma-outerwilds) |
+| Outer Wilds | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | [GitHub](https://github.com/ScaredOwlk/sbox-mounts-soma-outerwilds) |
+| Overlord I - II | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | [GitHub](https://github.com/ScaredOwlk/sbox-mounts-soma-outerwilds) |
+
 
 ## Mount Notes
 - You are allowed to make pull requests on the main sbox repo to have your mount added into the game officially so keep that in mind.
